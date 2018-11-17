@@ -1,5 +1,6 @@
 Have a look at [Data Store](https://jsonforms.io/docs/store)
-`<div>
+`
+<div>
   <JsonForms schema={personSchema}
              uischema={personUISchema}
              path='person'
@@ -8,6 +9,7 @@ Have a look at [Data Store](https://jsonforms.io/docs/store)
              uischema={addressUISchema}
              path='address'
   />
-</div>`
+</div>
+`
 
 If we update the schema var being passed, we could have a new form. It might require some refresh?
